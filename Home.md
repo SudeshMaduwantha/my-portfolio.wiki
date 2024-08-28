@@ -38,40 +38,15 @@ Portfolio: A gallery of my projects, each with a description, screenshot, and li
 Services: Information about the services I offer, such as web development, software development, and graphic design.
 Contact: A form and contact details for getting in touch with me.
 
-## Screenshots
-Here are some screenshots of the My-Portfolio website:
 
-### Homepage
-![Homepage](./packages/assests/Home.png)
-
-### About Section
-![About](./packages/assests/About.png)
-
-### Skills Section
-![Skills](./packages/assests/Skills.png)
-
-### Qualification Section
-![Qualification](./packages/assests/Qualifications.png)
-
-### Services Section
-![Services](./packages/assests/Services.png)
-
-### Portfolio Section
-![Portfolio](./packages/assests/Portfolio.png)
-
-### Contact Section
-![Contact](./packages/assests/Contact.png)
-
-### Footer Section
-![Footer](./packages/assests/Footer.png)
-
-Future Enhancements
+## Future Enhancements
 I plan to continuously improve the portfolio with new features and content. Some future enhancements include:
 
 Blog Section: Adding a blog to share my thoughts on web development, programming, and technology trends.
 Video Demos: Incorporating video demonstrations of my projects.
 Client Testimonials: Expanding the testimonials section with video testimonials and more feedback.
-Contact Information
+
+## Contact Information
 For any inquiries or collaboration opportunities, feel free to reach out to me:
 
 Email: sudeshmaduwantha205@gmail.com
